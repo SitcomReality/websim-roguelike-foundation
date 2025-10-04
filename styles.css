@@ -15,8 +15,8 @@ body {
     max-width: 1400px;
     margin: 0 auto;
     display: grid;
-    /* reduced inventory column and added a fourth column for upgrades */
-    grid-template-columns: 160px 1fr 320px 260px;
+    /* make four equal-width columns so player, inventory, shop and upgrades match */
+    grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
 
